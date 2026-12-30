@@ -1,2 +1,12 @@
-# atlas-foundry-147
-Alan Vo | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+# atlas-foundry-147 — Alan Vo
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+Maintainer: Alan Vo <alanvo@gmail.com>
+
+---
+
+Alan Vo · [alanvo.net](https://alanvo.net) · [X: @alanvoasi](https://x.com/alanvoasi)
