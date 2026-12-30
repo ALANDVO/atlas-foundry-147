@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "current_feature": "accessibility-metadata",
+  "features": [
+    {
+      "id": "accessibility-metadata",
+      "title": "Per-asset alt text or decorative flag for browser games",
+      "status": "done",
+      "acceptance": [
+        "Manifest schema includes optional alt_text (string) and decorative (boolean) fields per asset",
+        "Validator warns when an asset has neither alt_text nor decorative=true",
+        "Validator warns when alt_text looks like a filename",
+        "Validator warns when both alt_text and decorative are set",
+        "Old manifests remain valid (no schema break)"
+      ],
+      "implementation": ["atlas-foundry-147/manifest_validator.py"],
+      "tests": ["atlas-foundry-147/tests/test_manifest_validator.py"]
+    }
+  ]
+}
